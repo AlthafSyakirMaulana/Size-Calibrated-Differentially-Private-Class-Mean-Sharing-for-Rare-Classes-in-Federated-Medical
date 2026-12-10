@@ -1,0 +1,1 @@
+21:20 hiperparameter PathMNIST lengkap, job baru: 4_pathmnist_3-4 5_pathmnist_5-6 7_pathmnist_7-8 8_pathmnist_9 9_fedsams_la_path_0-2

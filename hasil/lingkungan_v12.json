@@ -1,0 +1,15 @@
+{
+ "cpu": "Apple M2",
+ "inti_cpu": 8,
+ "ram_gb": 8.0,
+ "os": "macOS-27.2.1-arm64-arm-64bit",
+ "python": "3.12.11",
+ "paket": {
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "torch": "2.15.0",
+  "timm": "1.0.31"
+ }
+}

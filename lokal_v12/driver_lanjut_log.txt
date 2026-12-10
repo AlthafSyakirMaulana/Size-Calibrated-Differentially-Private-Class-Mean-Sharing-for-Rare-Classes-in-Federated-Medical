@@ -1,0 +1,3 @@
+00:55 semua job selesai
+2250 run, 54 kunci hiperparameter, per dataset: {'bloodmnist': 810, 'isic2019': 630, 'pathmnist': 810}
+01:05 SELESAI
